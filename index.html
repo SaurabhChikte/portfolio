@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saurabh Chikte — Full-Stack Developer &amp; DevOps / Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Saurabh Sadashiv Chikte — Full-Stack Developer and DevOps & Cloud Engineer with 3.5+ years of experience building responsive websites, e-commerce platforms, custom admin panels, and cloud-hosted web applications." />
+  <meta name="keywords" content="Saurabh Chikte, Full-Stack Developer, Web Developer, DevOps Engineer, Cloud Engineer, React.js, Node.js, Express.js, MongoDB, MySQL, AWS VPS, Oracle Cloud, Nginx" />
+  <meta name="author" content="Saurabh Sadashiv Chikte" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saurabh Chikte — Full-Stack Developer &amp; DevOps / Cloud Engineer" />
+  <meta property="og:description" content="End-to-end web design, full-stack development, custom admin panels, and Linux/cloud deployment. Explore featured personal and company projects." />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306080F'/%3E%3Cpath d='M20 22L10 32L20 42M44 22L54 32L44 42M36 18L28 46' stroke='%2338BDF8' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Saurabh Sadashiv Chikte",
+      "jobTitle": "Full-Stack Developer & DevOps / Cloud Engineer",
+      "email": "mailto:saurabhschikte@gmail.com",
+      "telephone": "+91 84591 13491",
+      "sameAs": [
+        "https://www.linkedin.com/in/saurabh-chikte"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Gandhinagar / Chhatrapati Sambhajinagar",
+        "addressCountry": "IN"
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Saurabh Chikte Home">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">
+          <strong>Saurabh Chikte</strong>
+          <small>Full-Stack · DevOps</small>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch Light / Dark Mode">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <button class="icon-btn mobile-toggle" id="mobileToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Full-Stack Engineering · DevOps &amp; Cloud Operations
+          </div>
+
+          <h1>
+            Saurabh Sadashiv <span class="gradient-text">Chikte</span>
+          </h1>
+          <p class="hero-role">
+            Full-Stack Developer &amp; DevOps / Cloud Engineer
+          </p>
+          <p class="hero-desc">
+            I design, engineer, and deploy complete web applications from <span class="serif-accent">concept to production</span>—combining modern frontend interfaces, secure REST APIs, custom admin panels, and resilient Linux &amp; cloud infrastructure.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/saurabh-chikte" target="_blank" rel="noopener noreferrer" class="hero-link">
+              LinkedIn
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <div class="metric-val">3.5+ Years</div>
+              <div class="metric-label">Full-Stack &amp; Cloud Ops</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">End-to-End</div>
+              <div class="metric-label">UI/UX, APIs, Admin &amp; VPS</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">M.Sc. CS</div>
+              <div class="metric-label">Enterprise &amp; SATCOM Scale</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card spotlight-card reveal" aria-label="Full-Stack Delivery Architecture">
+          <div class="blueprint-head">
+            <div class="dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="blueprint-title">delivery-architecture.yml</span>
+            <span class="blueprint-status">Production</span>
+          </div>
+
+          <div class="stack-flow">
+            <div class="flow-step">
+              <span class="flow-num">01</span>
+              <div class="flow-body">
+                <h3>UI/UX &amp; Responsive Frontend</h3>
+                <p>Mobile-first interfaces crafted with React.js, Tailwind CSS, Bootstrap, and semantic HTML5/CSS3.</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <span class="flow-num">02</span>
+              <div class="flow-body">
+                <h3>Backend APIs &amp; Admin Panels</h3>
+                <p>Node.js, Express.js &amp; PHP REST APIs with authentication, RBAC, and MongoDB / MySQL databases.</p>
+              </div>
+            </div>
+            <div class="flow-step">
+              <span class="flow-num">03</span>
+              <div class="flow-body">
+                <h3>Cloud Hosting &amp; DevOps</h3>
+                <p>Linux VPS operations on AWS &amp; Oracle Cloud using Nginx, PM2, SSH, and production monitoring.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="blueprint-footer">
+            <span>Gandhinagar · Chhatrapati Sambhajinagar, IN</span>
+            <span class="mono-pill">Nginx · PM2 · Linux</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Experience Section -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">About &amp; Background</span>
+          <h2 class="section-title">Engineering web products from <span class="serif-accent">interface to infrastructure</span></h2>
+          <p class="section-subtitle">
+            Combining full-stack application engineering with hands-on Linux and cloud operations for reliable, end-to-end delivery.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card spotlight-card about-copy reveal">
+            <div class="card-kicker">Profile &amp; Education</div>
+            <p>
+              I am a <strong>Full-Stack Developer &amp; DevOps / Cloud Engineer</strong> and <strong>M.Sc. Computer Science</strong> graduate with 3.5+ years of experience building responsive websites, e-commerce platforms, administrative dashboards, and production web services.
+            </p>
+            <p>
+              Currently serving as an <strong>IT Executive / Full-Stack Developer at BISAG-N</strong> (via Pioneer E Solutions), I develop education-oriented applications for NCERT and internal SATCOM operational systems, while managing Linux-based VPS environments across AWS and Oracle Cloud with Nginx and PM2.
+            </p>
+            <p>
+              Alongside enterprise systems, I independently design, build, and deploy complete client websites—handling UI/UX, frontend, backend APIs, database integration, custom admin panels, and production hosting.
+            </p>
+
+            <div class="edu-box">
+              <div class="edu-card">
+                <div>
+                  <div class="edu-degree">M.Sc. in Computer Science</div>
+                  <div class="edu-meta">Dr. Babasaheb Ambedkar Marathwada University (BAMU)</div>
+                </div>
+                <span class="edu-pill">2023–2025 · 68%</span>
+              </div>
+              <div class="edu-card">
+                <div>
+                  <div class="edu-degree">B.Sc. in Computer Science</div>
+                  <div class="edu-meta">Dr. Babasaheb Ambedkar Marathwada University (BAMU)</div>
+                </div>
+                <span class="edu-pill">2019–2022 · 76.90%</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="card spotlight-card timeline-wrap reveal">
+            <div class="card-kicker">Experience Timeline</div>
+            <div class="timeline">
+              <div class="exp-item is-current">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="exp-head">
+                  <h3 class="exp-role">IT Executive / Full-Stack Developer</h3>
+                  <span class="exp-date">Jun 2023 – Present</span>
+                </div>
+                <div class="exp-org">BISAG-N (via Pioneer E Solutions) · Gandhinagar, Gujarat</div>
+                <ul class="exp-list">
+                  <li>Develop internal SATCOM systems and NCERT education applications using React.js, Tailwind CSS, Node.js, Express.js, PHP, Python, MongoDB, and MySQL.</li>
+                  <li>Deploy and maintain production applications on AWS &amp; Oracle Cloud Linux VPS using Nginx and PM2 with ongoing troubleshooting.</li>
+                  <li>Support broadcast shift engineering, scheduling/device-management modules, and media quality-control workflows.</li>
+                </ul>
+              </div>
+
+              <div class="exp-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="exp-head">
+                  <h3 class="exp-role">Full-Stack Developer Intern</h3>
+                  <span class="exp-date">Jun 2022 – Nov 2022</span>
+                </div>
+                <div class="exp-org">CyberX Security Technologies · Chhatrapati Sambhajinagar</div>
+                <ul class="exp-list">
+                  <li>Built responsive web interfaces using HTML5, CSS3, JavaScript, and Bootstrap.</li>
+                  <li>Developed PHP &amp; MySQL backend modules, customer database automation, and debugging workflows.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Technical Stack</span>
+          <h2 class="section-title">Technologies &amp; Operational Expertise</h2>
+          <p class="section-subtitle">
+            Core technologies and infrastructure tools I use to deliver fast interfaces, secure APIs, structured databases, and dependable hosting.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card spotlight-card skill-card reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              Frontend Engineering
+            </h3>
+            <div class="tag-cloud">
+              <span class="tag">React.js</span>
+              <span class="tag">JavaScript (ES6+)</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Responsive UI Design</span>
+            </div>
+          </div>
+
+          <div class="card spotlight-card skill-card reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg>
+              </span>
+              Backend, APIs &amp; Security
+            </h3>
+            <div class="tag-cloud">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">PHP</span>
+              <span class="tag">Python (Basic)</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Authentication</span>
+              <span class="tag">Role-Based Access Control (RBAC)</span>
+              <span class="tag">API Security</span>
+            </div>
+          </div>
+
+          <div class="card spotlight-card skill-card reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </span>
+              Databases &amp; Developer Tools
+            </h3>
+            <div class="tag-cloud">
+              <span class="tag">MongoDB</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Postman</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">AI-Assisted Dev Tools</span>
+            </div>
+          </div>
+
+          <div class="card spotlight-card skill-card reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              </span>
+              Cloud, DevOps &amp; Systems
+            </h3>
+            <div class="tag-cloud">
+              <span class="tag">AWS VPS</span>
+              <span class="tag">Oracle Cloud VPS</span>
+              <span class="tag">Linux Server Admin</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">PM2</span>
+              <span class="tag">Docker (Working Knowledge)</span>
+              <span class="tag">CI/CD Workflows</span>
+              <span class="tag">SSH &amp; Web Hosting</span>
+              <span class="tag">Production Debugging</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Selected Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Live web applications spanning digital publishing, e-commerce, coaching, and national EdTech—clearly distinguishing independent projects from company-delivered enterprise work.
+          </p>
+        </div>
+
+        <div class="projects-toolbar reveal">
+          <div class="filter-group" role="tablist" aria-label="Filter projects by ownership">
+            <button class="filter-btn active" type="button" data-filter="all">All Projects (4)</button>
+            <button class="filter-btn" type="button" data-filter="personal">Personal Projects (3)</button>
+            <button class="filter-btn" type="button" data-filter="company">Company Project (1)</button>
+          </div>
+          <p class="projects-note">Clear ownership badges separate personal builds from BISAG-N company work.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: The Kakhaga Magazine -->
+          <article class="project-card spotlight-card reveal" data-category="personal">
+            <div class="project-preview preview-kakhaga">
+              <div class="preview-top">
+                <span class="badge badge-personal">Personal Project</span>
+                <span class="domain-pill">thekakhaga.com</span>
+              </div>
+
+              <div class="mini-browser" aria-hidden="true">
+                <div class="mini-browser-bar">
+                  <span class="mb-dots"><i></i><i></i><i></i></span>
+                  <span class="mb-url">Magazine cum Book · Vol. 01</span>
+                </div>
+                <div class="mb-content mb-kakhaga">
+                  <div class="mb-kakhaga-left">
+                    <span class="mb-eyebrow">Bi-Monthly Publication</span>
+                    <strong>Kakhaga — 20 min</strong>
+                  </div>
+                  <div class="mb-kakhaga-plans">
+                    <span>₹599</span>
+                    <span>₹999</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">The Kakhaga Magazine</h3>
+              <p class="project-desc">
+                An editorial e-commerce platform for a bi-monthly "Magazine cum Book" publication, allowing readers to explore editions, subscribe to multi-month plans, and purchase directly online.
+              </p>
+              <ul class="feature-list">
+                <li>Editorial storytelling showcase with subscription &amp; pre-order checkout</li>
+                <li>Complete custom admin panel for editions, orders, and subscribers</li>
+                <li>Responsive mobile-first layout built for smooth reading &amp; conversion</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-role-tag">Full-Stack · Design to Deployment</span>
+                <a href="https://thekakhaga.com" target="_blank" rel="noopener noreferrer" class="live-link">
+                  Visit Live Site
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Urban Glimmer -->
+          <article class="project-card spotlight-card reveal" data-category="personal">
+            <div class="project-preview preview-glimmer">
+              <div class="preview-top">
+                <span class="badge badge-personal">Personal Project</span>
+                <span class="domain-pill">urbanglimmer.com</span>
+              </div>
+
+              <div class="mini-browser" aria-hidden="true">
+                <div class="mini-browser-bar">
+                  <span class="mb-dots"><i></i><i></i><i></i></span>
+                  <span class="mb-url">Cosmetics &amp; Jewellery Store</span>
+                </div>
+                <div class="mb-content mb-glimmer">
+                  <div class="mb-glimmer-head">
+                    <strong>Urban Glimmer</strong>
+                    <span class="mb-chip">Pan-India Store</span>
+                  </div>
+                  <div class="mb-glimmer-grid">
+                    <span>Necklaces</span>
+                    <span>Rings</span>
+                    <span>Watches</span>
+                    <span>Admin</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Urban Glimmer</h3>
+              <p class="project-desc">
+                A modern D2C e-commerce storefront for cosmetics, everyday jewellery, and watches—engineered for fast product discovery, shopping cart workflows, and pan-India order fulfillment.
+              </p>
+              <ul class="feature-list">
+                <li>Category-driven catalog (Necklaces, Rings, Earrings, Watches) &amp; new arrivals</li>
+                <li>Complete online shopping flow with cart, policies, and newsletter capture</li>
+                <li>Full-featured admin panel for inventory, product catalog, and order control</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-role-tag">Full-Stack · E-Commerce &amp; Admin</span>
+                <a href="https://www.urbanglimmer.com" target="_blank" rel="noopener noreferrer" class="live-link">
+                  Visit Live Site
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: PM eVidya (NCERT) -->
+          <article class="project-card spotlight-card reveal" data-category="company">
+            <div class="project-preview preview-evidya">
+              <div class="preview-top">
+                <span class="badge badge-company">Company Project · BISAG-N</span>
+                <span class="domain-pill">pmevidyaapps.ncert.gov.in</span>
+              </div>
+
+              <div class="mini-browser" aria-hidden="true">
+                <div class="mini-browser-bar">
+                  <span class="mb-dots"><i></i><i></i><i></i></span>
+                  <span class="mb-url">NCERT · National EdTech OTT</span>
+                </div>
+                <div class="mb-content mb-evidya">
+                  <div class="mb-evidya-player">
+                    <span class="mb-live">● OTT</span>
+                    <strong>PM eVidya Portal</strong>
+                  </div>
+                  <div class="mb-evidya-tags">
+                    <span>React SPA</span>
+                    <span>Admin Dashboards</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">PM eVidya (NCERT)</h3>
+              <p class="project-desc">
+                National-scale educational OTT and digital learning web application developed professionally as part of my role at BISAG-N to support NCERT's multi-modal education initiatives.
+              </p>
+              <ul class="feature-list">
+                <li>Contributed to web application development, deployment, and maintenance</li>
+                <li>Built React-based interfaces and administrative dashboards for digital services</li>
+                <li>Integrated backend APIs, database operations, and reliable production hosting</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-role-tag">Professional Work · BISAG-N</span>
+                <a href="https://pmevidyaapps.ncert.gov.in" target="_blank" rel="noopener noreferrer" class="live-link">
+                  Visit Live Site
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: NLP India Training -->
+          <article class="project-card spotlight-card reveal" data-category="personal">
+            <div class="project-preview preview-nlp">
+              <div class="preview-top">
+                <span class="badge badge-personal">Personal Project</span>
+                <span class="domain-pill">nlpindiatraining.com</span>
+              </div>
+
+              <div class="mini-browser" aria-hidden="true">
+                <div class="mini-browser-bar">
+                  <span class="mb-dots"><i></i><i></i><i></i></span>
+                  <span class="mb-url">Certified Courses &amp; Coaching</span>
+                </div>
+                <div class="mb-content mb-nlp">
+                  <div class="mb-nlp-title">NLP India Training</div>
+                  <div class="mb-nlp-tracks">
+                    <span>Practitioner</span>
+                    <span>Master</span>
+                    <span>Trainer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">NLP India Training</h3>
+              <p class="project-desc">
+                A conversion-focused coaching and certification website personally designed and developed for accredited NLP courses, 1-on-1 coaching programs, and multimedia resources.
+              </p>
+              <ul class="feature-list">
+                <li>Structured course showcases (Practitioner, Master Practitioner, Trainers Training)</li>
+                <li>Responsive Bootstrap layout with subtle scroll animations, podcast &amp; media support</li>
+                <li>Integrated student login, blog resources, and consultation inquiry flows</li>
+              </ul>
+              <div class="project-footer">
+                <span class="project-role-tag">Personal Work · UI/UX &amp; Development</span>
+                <a href="https://www.nlpindiatraining.com/" target="_blank" rel="noopener noreferrer" class="live-link">
+                  Visit Live Site
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-projects-banner reveal">
+          <p>
+            <strong>Beyond these featured builds:</strong> I have also designed, developed, and deployed several additional business websites, e-commerce storefronts, and Linux-hosted web applications.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Saurabh Sadashiv Chikte · Full-Stack Developer &amp; DevOps / Cloud Engineer</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="mailto:saurabhschikte@gmail.com">saurabhschikte@gmail.com</a>
+        <a href="https://www.linkedin.com/in/saurabh-chikte" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
